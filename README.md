@@ -6,6 +6,8 @@ Within hours of NASA's December 7, 2026 release of first-light observations from
 
 Neither object appears in the **IAU Transient Name Server (TNS)**, **NASA/IPAC Extragalactic Database (NED)**, **Gaia DR3**, **CatWISE2020** (at the transient coordinates), or the **IMCCE SkyBoT** solar-system database.
 
+> **Full Technical Paper:** Read the complete astrophysics manuscript — including full methodology, all rejected commissioning false positives, the `romancal` v1.0.2 vs. v1.2.0 Level-3 bad-pixel proof, SED modeling, and a dedicated critical-referee discussion — in **[`paper/manuscript.md`](paper/manuscript.md)**.
+
 ![Hero Discovery Showcase](figures/fig1_roman_euclid_supernovae_hero.png)
 
 ---
@@ -124,6 +126,8 @@ Euclid Deep Field South (`2024-08-14 .. 2025-01-22`) shows zero detection across
 ```text
 roman-euclid-supernovae/
 ├── pyproject.toml                       # uv-managed Python dependencies
+├── paper/
+│   └── manuscript.md                    # Full technical astrophysics paper
 ├── data/
 │   ├── final_sncosmo_results.json       # Final photometry, astrometry & SALT3-NIR spectra
 │   └── sn2_edfs_phot.json               # 6-band aperture photometry for SN-2
