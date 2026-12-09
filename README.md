@@ -1,10 +1,11 @@
-# Two Unannounced Extragalactic Supernovae Discovered by Cross-Matching ESA Euclid DR1 and NASA Roman First Light
+# Extragalactic Supernovae Discovered by Cross-Matching ESA Euclid DR1 and NASA Roman First Light (`AT 2026amtf` & `AT 2026amqv`)
 
 ![Animated Before and After Blink](figures/fig3_blink_euclid_to_roman_SN1_SN2.gif)
 
-Within hours of NASA's December 7, 2026 release of first-light observations from the **Nancy Grace Roman Space Telescope**, we cross-matched more than **1.9 million sources** between the **European Space Agency (ESA) Euclid Data Release 1** archive (2024–2025) and **NASA Roman Wide Field Instrument (WFI)** catalogs (October 2026). After eliminating commissioning Level-3 hot-pixel leaks and Euclid catalog deblending misses through direct pixel cutouts and raw Level-2 exposure audits, **two unannounced extragalactic Type Ia supernova candidates** (`SN-1` and `SN-2`) survived every check.
+Within hours of NASA's December 7, 2026 release of first-light observations from the **Nancy Grace Roman Space Telescope**, we cross-matched more than **1.9 million sources** between the **European Space Agency (ESA) Euclid Data Release 1** archive (2024–2025) and **NASA Roman Wide Field Instrument (WFI)** catalogs (October 2026). After eliminating commissioning Level-3 hot-pixel leaks and Euclid catalog deblending misses through direct pixel cutouts and raw Level-2 exposure audits, **two extragalactic Type Ia supernova candidates** (`SN-1` and `SN-2`) survived every check:
 
-Neither object appears in the **IAU Transient Name Server (TNS)**, **NASA/IPAC Extragalactic Database (NED)**, **Gaia DR3**, **CatWISE2020** (at the transient coordinates), or the **IMCCE SkyBoT** solar-system database.
+- **`SN-1` → [`AT 2026amtf`](https://www.wis-tns.org/object/2026amtf) (New IAU Discovery):** Registered on the IAU Transient Name Server (TNS) as a new discovery in Abell 3128 (`PID 1061`, a single-epoch commissioning field not searched by the Roman RAPID difference-imaging pipeline).
+- **`SN-2` → [`AT 2026amqv`](https://www.wis-tns.org/object/2026amqv) (Independent Recovery of Caltech/IPAC RAPID Transient):** Upon submitting to TNS on December 9, 2026, we confirmed that `SN-2` in Euclid Deep Field South (`PID 1062`) had been reported hours earlier (December 8, 2026, 18:04 UTC) by Caltech/IPAC's official NASA Roman **RAPID** team (Kasliwal et al., [TNS AstroNote 2026-359](https://www.wis-tns.org/astronotes/astronote/2026-359), `2026TNSAN.359....1K`) as one of 14 vetted commissioning ground-truth transients. Our six-band photometry and Euclid Deep upper limits are now attached to `AT 2026amqv` on TNS, providing an independent blind validation of our Euclid × Roman pipeline.
 
 > **Full Technical Paper:** Read the complete astrophysics manuscript — including full methodology, all rejected commissioning false positives, the `romancal` v1.0.2 vs. v1.2.0 Level-3 bad-pixel proof, SED modeling, and a dedicated critical-referee discussion — in **[`paper/manuscript.md`](paper/manuscript.md)**.
 
@@ -14,8 +15,9 @@ Neither object appears in the **IAU Transient Name Server (TNS)**, **NASA/IPAC E
 
 ## 1. Executive Summary of Discoveries
 
-| Property | `SN-1` (`Roman-Euclid-2026-SN1`) | `SN-2` (`Roman-Euclid-2026-SN2`) |
+| Property | `SN-1` (`AT 2026amtf`) | `SN-2` (`AT 2026amqv`) |
 |---|---|---|
+| **IAU TNS Designation** | **[`AT 2026amtf`](https://www.wis-tns.org/object/2026amtf)** (New discovery; Reporter: Pedro Alcocer) | **[`AT 2026amqv`](https://www.wis-tns.org/object/2026amqv)** (Prior discovery: Caltech/IPAC RAPID, [AstroNote 2026-359](https://www.wis-tns.org/astronotes/astronote/2026-359); independent recovery + 6-band photometry attached) |
 | **Field / MAST Program** | Abell 3128 (`PID 1061`, PI: J. Schlieder) | Euclid Deep Field South (`PID 1062`, PI: R. Hounsell) |
 | **Roman Skycell** | `054m53x62y38` | `057m50x52y61` |
 | **Coordinates (ICRS J2000)** | `52.537442°, −52.521847°` (`03:30:08.986, −52:31:18.65`) | `58.505440°, −49.397472°` (`03:54:01.306, −49:23:50.90`) |
@@ -30,7 +32,7 @@ Neither object appears in the **IAU Transient Name Server (TNS)**, **NASA/IPAC E
 | **Raw Level-2 Verification (`romancal 1.2.0`)** | 20/20 clean exposures (`DQ = 0x0`) across **4 independent detectors** (`WFI11, WFI02, WFI12, WFI03`) | 18/18 clean exposures (`DQ = 0x0`) shifted **764 px** on `WFI02` across all 6 filters |
 | **Flux & Astrometric Stability (6h)** | `1.0%` (`0.011 mag`) in `F062`; `< 6 mas` motion | `0.7%–3.8%` across 4 bands; `< 14 mas` motion |
 | **Euclid–Roman WCS Tie** | `22 mas` on surrounding field galaxies | `14.7 mas` (`r_corr = 0.955`) on surrounding galaxies |
-| **External Catalogs (TNS / NED / Gaia / SkyBoT)** | 0 hits | 0 hits |
+| **External Catalogs (NED / Gaia / SkyBoT)** | 0 hits (TNS: [`AT 2026amtf`](https://www.wis-tns.org/object/2026amtf)) | 0 hits (TNS: [`AT 2026amqv`](https://www.wis-tns.org/object/2026amqv), RAPID) |
 
 ---
 
@@ -162,3 +164,4 @@ uv run python -c "import json; d=json.load(open('data/final_sncosmo_results.json
 - **NASA Nancy Grace Roman Space Telescope:** Public first-light commissioning data retrieved via MAST (`PID 1061`, PI: J. Schlieder; `PID 1062`, PI: R. Hounsell).
 - **ESA Euclid Mission:** Public Data Release 1 catalogs and MER mosaics retrieved via the ESA Euclid Science Archive TAP & cutout services.
 - **Supernova Modeling:** `sncosmo` with `SALT3-NIR` (Pierel et al. 2022) and official Roman WFI filter transmission curves.
+- **Prior Discovery Credit (`AT 2026amqv`):** Caltech/IPAC **RAPID** PIT team (Kasliwal et al. 2026, [TNS AstroNote 2026-359](https://www.wis-tns.org/astronotes/astronote/2026-359), `2026TNSAN.359....1K`), who reported `AT 2026amqv` (`SN-2`) in EDF-S (`PID 1062`) on December 8, 2026 via Roman-to-Roman difference imaging.
