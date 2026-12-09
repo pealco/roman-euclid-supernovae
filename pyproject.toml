@@ -1,0 +1,19 @@
+[project]
+name = "roman-euclid-supernovae"
+version = "0.1.0"
+description = "Joint ESA Euclid DR1 and NASA Roman Space Telescope First-Light Supernova Discovery & Raw Level-2 Verification"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "asdf>=3.0.0",
+    "astropy>=6.0.0",
+    "astroquery>=0.4.7",
+    "matplotlib>=3.8.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "pillow>=10.0.0",
+    "pyarrow>=15.0.0",
+    "requests>=2.31.0",
+    "scipy>=1.12.0",
+    "sncosmo>=2.11.0",
+]

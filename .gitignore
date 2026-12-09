@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.asdf
+*.fits
+*.parquet
+*.npy
+.DS_Store
+tmp_*/
+l2_*/
